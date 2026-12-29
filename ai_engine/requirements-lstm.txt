@@ -1,0 +1,4 @@
+# OPTIONAL: install this to switch the fault forecaster from the built-in
+# Gradient-Boosting fallback to a real Keras LSTM.
+# (TensorFlow needs Python 3.9 - 3.12 on 64-bit Windows/Linux/macOS)
+tensorflow>=2.16

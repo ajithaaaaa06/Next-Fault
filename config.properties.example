@@ -1,0 +1,24 @@
+# Copy this file to config.properties and set local credentials.
+db.host=localhost
+db.port=3306
+db.name=mpls_copilot
+db.user=root
+db.password=
+
+ai.host=127.0.0.1
+ai.port=5000
+
+telemetry.source=containerlab
+containerlab.wsl_distro=Ubuntu-20.04
+containerlab.gnmi_host=127.0.0.1
+containerlab.gnmi_user=admin
+containerlab.gnmi_password=
+
+ollama.url=http://localhost:11434
+ollama.model=llama3
+ollama.timeout_seconds=180
+
+sim.tick_seconds=2
+sim.minutes_per_tick=1
+sim.auto_faults=true
+sim.fault_rate=0.6

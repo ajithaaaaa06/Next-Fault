@@ -1,0 +1,10 @@
+.venv/
+target/
+__pycache__/
+ai_engine/models/
+config.properties
+containerlab/clab-mpls-lab/
+containerlab/ansible-inventory.yml
+containerlab/nornir-simple-inventory.yml
+containerlab/topology-data.json
+containerlab/authorized_keys

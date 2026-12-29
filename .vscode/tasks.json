@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Start AI engine",
+      "type": "shell",
+      "windows": { "command": "${workspaceFolder}\\run-ai-engine.bat" },
+      "linux": { "command": "${workspaceFolder}/run-ai-engine.sh" },
+      "osx": { "command": "${workspaceFolder}/run-ai-engine.sh" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "group": "copilot" }
+    },
+    {
+      "label": "2. Start dashboard",
+      "type": "shell",
+      "windows": { "command": "${workspaceFolder}\\run-dashboard.bat" },
+      "linux": { "command": "${workspaceFolder}/run-dashboard.sh" },
+      "osx": { "command": "${workspaceFolder}/run-dashboard.sh" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "group": "copilot" }
+    },
+    {
+      "label": "Start everything",
+      "dependsOn": ["1. Start AI engine", "2. Start dashboard"],
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Dashboard (Java Swing)",
+      "request": "launch",
+      "mainClass": "com.nextfault.copilot.Main",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "debugpy",
+      "name": "AI Engine (Python Flask)",
+      "request": "launch",
+      "program": "${workspaceFolder}/ai_engine/app.py",
+      "cwd": "${workspaceFolder}/ai_engine",
+      "console": "integratedTerminal"
+    }
+  ]
+}
